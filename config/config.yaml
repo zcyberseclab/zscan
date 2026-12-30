@@ -187,6 +187,7 @@ tcp_ports:
   - 1080  # SOCKS
   - 3128  # Squid
   - 8080  # HTTP Proxy
+  - 8788  # WorkBuddy Console (wb-proxy)
   - 8118  # Privoxy
   - 9080  # Generic Proxy
 
