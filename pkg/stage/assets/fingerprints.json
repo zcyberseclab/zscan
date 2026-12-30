@@ -1,4 +1,18 @@
 {
+  "codebuddy": {
+    "body": [
+      "(?is)<title[^>]*>\\s*CodeBuddy Code Remote Control\\s*</title>",
+      "(?is)<title[^>]*>\\s*WorkBuddy\\s*控制台\\s*</title>"
+    ],
+    "headers": [
+      "(?i)wb-proxy/"
+    ],
+    "vendor": "Tencent",
+    "devicetype": "ai-agent",
+    "tags": [
+      "workbuddy"
+    ]
+  },
   "gitlab": {
     "body": [
       "GitLab"
